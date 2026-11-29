@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-red" alt="License" />
+<img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
-> Final project for the *Mobile Applications Project* course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project. Unofficial, non-commercial fan work, not affiliated with Metron or any comic publisher (see [Disclaimer](#disclaimer)).
+> Final project for the _Mobile Applications Project_ course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project. Unofficial, non-commercial fan work, not affiliated with Metron or any comic publisher (see [Disclaimer](#disclaimer)).
 
 ## Screenshots
 
@@ -44,16 +44,16 @@
 
 ## Tech stack
 
-| Area | Technology |
-| --- | --- |
-| Framework | Flutter / Dart (SDK `>=3.10.0 <4.0.0`) |
-| State management | [flutter_riverpod](https://pub.dev/packages/flutter_riverpod) + `riverpod_generator` |
-| Navigation | [go_router](https://pub.dev/packages/go_router) |
-| Backend | Firebase (Authentication + Cloud Firestore) |
-| External API | [Metron Comic Book Database](https://metron.cloud/) via `dio` (Basic Auth, rate-limiting interceptor) |
-| Data models | `freezed` + `json_serializable` |
-| Error handling | `fpdart` (`Either` / `Option`) |
-| Testing | `flutter_test` + `mocktail` |
+| Area             | Technology                                                                                            |
+| ---------------- | ----------------------------------------------------------------------------------------------------- |
+| Framework        | Flutter / Dart (SDK `>=3.10.0 <4.0.0`)                                                                |
+| State management | [flutter_riverpod](https://pub.dev/packages/flutter_riverpod) + `riverpod_generator`                  |
+| Navigation       | [go_router](https://pub.dev/packages/go_router)                                                       |
+| Backend          | Firebase (Authentication + Cloud Firestore)                                                           |
+| External API     | [Metron Comic Book Database](https://metron.cloud/) via `dio` (Basic Auth, rate-limiting interceptor) |
+| Data models      | `freezed` + `json_serializable`                                                                       |
+| Error handling   | `fpdart` (`Either` / `Option`)                                                                        |
+| Testing          | `flutter_test` + `mocktail`                                                                           |
 
 ## Architecture
 
@@ -130,7 +130,9 @@ flutter test
 
 ## License
 
-The source code of this project was written for a course assignment; all rights reserved by the authors. The ComicTrack logo (`assets/brand/logo.png`) was created by Sofia Teixeira. Comic data from Metron remains under its own license ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Cover images, names, characters, and trademarks belong to their respective owners and are not covered by that license or by this project's license.
+The source code of this project is released under the [MIT License](LICENSE).
+
+The ComicTrack logo (`assets/brand/logo.png`) was created by Sofia Teixeira and is not covered by the MIT License; all rights reserved. Comic data from Metron remains under its own license ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Cover images, names, characters, and trademarks belong to their respective owners and are not covered by this project's license.
 
 ## Disclaimer
 
