@@ -16,7 +16,9 @@
 <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
-> Final project for the _Mobile Applications Project_ course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project. Unofficial, non-commercial fan work, not affiliated with Metron or any comic publisher (see [Disclaimer](#disclaimer)).
+> Final project for the Mobile Applications Project course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026).  
+> Developed as a group project.  
+> Unofficial, non-commercial fan work, not affiliated with Metron or any comic publisher (see [Disclaimer](#disclaimer)).
 
 ## Screenshots
 
@@ -119,9 +121,9 @@ flutter test
 
 ## Team
 
-- **Sofia Teixeira**: project architecture and domain layer, Metron API integration, Google Sign-In and user profile, catalog and collection screens
-- **Guilherme Teixeira**: UI screens and navigation, dark theme, unit tests
-- **Gonçalo Pereira**: Firebase Authentication and Cloud Firestore persistence
+- [Sofia Teixeira](https://github.com/sofiaateixeiraa): project architecture and domain layer, Metron API integration, Google Sign-In and user profile, catalog and collection screens
+- [Guilherme Teixeira](https://github.com/guiteixeira30): UI screens and navigation, dark theme, unit tests
+- [Gonçalo Pereira](https://github.com/Yatate): Firebase Authentication and Cloud Firestore persistence
 
 ## Acknowledgements
 
