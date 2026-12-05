@@ -16,8 +16,8 @@
 <img src="https://img.shields.io/badge/license-MIT-blue" alt="License" />
 </p>
 
-> Final project for the Mobile Applications Project course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026).  
-> Developed as a group project.  
+> Final project for the Mobile Applications Project course unit of the Software Development CTeSP at ISTEC Porto (academic year 2025/2026). Developed as a group project.  
+> Completed in July 2026.  
 > Unofficial, non-commercial fan work, not affiliated with Metron or any comic publisher (see [Disclaimer](#disclaimer)).
 
 ## Screenshots
